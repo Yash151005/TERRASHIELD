@@ -49,7 +49,7 @@ st.markdown(
     }
 
     .block-container {
-        padding-top: 1.2rem;
+        padding-top: 2rem;
         padding-bottom: 2rem;
         max-width: 1480px;
     }
@@ -63,6 +63,8 @@ st.markdown(
     /* Top Command Header */
     .c2-header {
         display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem 1rem;
         align-items: center;
         justify-content: space-between;
         padding: 0.9rem 1.2rem;
@@ -71,12 +73,18 @@ st.markdown(
         border-radius: 12px;
         margin-bottom: 0.85rem;
     }
+    .c2-header > div:first-child {
+        flex: 1 1 32rem;
+        min-width: 0;
+    }
     .c2-title {
         font-size: 1.35rem;
         font-weight: 700;
+        line-height: 1.35;
         letter-spacing: -0.02em;
         color: #f8fafc;
         margin: 0;
+        overflow-wrap: anywhere;
     }
     .c2-subtitle {
         font-family: 'JetBrains Mono', monospace;
