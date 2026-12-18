@@ -206,13 +206,3 @@ The interactive 3D Command Interface will open in your browser at `http://localh
 
 ---
 
-## 👥 Team — VibeForge X
-
-**Vishwakarma Institute of Technology, Pune, Maharashtra**
-
-| Role | Participant |
-| :--- | :--- |
-| **Team Lead & Digital Twin Engine** | Participant 1 |
-| **Viewshed & Covert Routing (WatchPost / GhostPath)** | Participant 2 |
-| **Network Resilience & Risk Modeling (SupplyShield / DisasterNav)** | Participant 3 |
-| **3D Command UI & Scenario Integration** | Participant 4 |
